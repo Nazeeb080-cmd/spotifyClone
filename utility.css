@@ -1,0 +1,74 @@
+.bg-color {
+  background-color: black;
+}
+.color-reverse {
+  filter: invert(1);
+}
+.size {
+  height: 1.5rem;
+  width: 1.5rem;
+}
+.padding {
+  padding-right: 10px;
+}
+.padding1 {
+  padding-left: 10px;
+}
+.padding {
+  padding: 10px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: black;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: grey;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: grey;
+}
+.songsStore {
+  display: flex;
+  justify-content: center;
+
+  gap: 10px;
+}
+
+.size2 {
+  height: 1.2rem;
+  width: 1.2rem;
+}
+h3 {
+  color: white;
+}
+.footlist div {
+  padding: 0.4rem;
+}
+.socialSize {
+  height: 1.2rem;
+  width: 1.2rem;
+}
+.sizeOf {
+  height: 50rem;
+  width: 100%;
+}
+.songStore div{
+  margin: 5px;
+  padding: 0px 0.5rem 0px 0.5rem;
+  color: white;
+  height: 4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid white;
+}
+.songStore div span{
+  padding: 10px ;
+}

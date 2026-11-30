@@ -1,0 +1,250 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  color: #b3b3b3;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+nav {
+  position: sticky;
+  width: 100vw;
+  height: 3.5rem;
+  margin: calc(var(--panel-gap) * -1);
+  padding: calc(var(--panel-gap));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.symbols {
+  padding-left: 20px;
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  width: 6rem;
+  gap: 50px;
+}
+.logo {
+  zoom: 1.35;
+}
+.searchBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 27rem;
+  height: 3rem;
+  border-radius: 2rem;
+  background-color: #1f1f1f;
+}
+
+input {
+  height: 60%;
+  width: 80%;
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-right: 1px solid grey;
+  font-size: medium;
+  font-weight: 500;
+}
+.mainCapsule {
+  width: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.capsule {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  height: 20px;
+  width: 20rem;
+  border-right: 1px solid rgb(255, 255, 255);
+  font-weight: 600;
+}
+.capsule1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+}
+.installBar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 3.5rem;
+  gap: 4px;
+}
+.installBar img {
+  height: 1rem;
+  width: 1rem;
+}
+.login button {
+  width: 6.5rem;
+  height: 3rem;
+  border-radius: 2rem;
+  color: black;
+  font-weight: bolder;
+}
+.main {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: black;
+}
+.left {
+  position: relative;
+  margin: 1rem 0rem 1rem 1rem;
+  width: 28vw;
+  height: 100vh;
+  background-color: rgba(18, 18, 16, 1);
+  border-radius: 0.5rem;
+}
+.right {
+  position: relative;
+  margin: 1rem 1rem 1rem 0rem;
+  width: 72vw;
+  height: 100vh;
+  background-color: #1f1f1f;
+  border-radius: 0.5rem;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+.libraryCapsule {
+  margin: 1rem;
+  padding: 0.5rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.5rem;
+}
+.songStore {
+  position: relative;
+  width: inherit;
+  height: 320px;
+  overflow-y: overlay;
+display: flex;
+flex-direction: column;
+justify-content: center;
+
+  
+}
+.languagebtn button {
+  width: 6rem;
+  height: 2rem;
+  background-color: inherit;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.596);
+  border-radius: 1rem;
+  position: relative;
+  top: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: bold;
+}
+.footer {
+  height: 10rem;
+  width: 90%;
+  margin: 5rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  
+  
+}
+.socialMedia {
+  width: 150px;
+  display: flex;
+  justify-content: space-between;
+}
+.socialMedia span {
+  height: 2.5rem;
+  width: 2.5rem;
+  border-radius: 50%;
+  background-color: #b3b3b32c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ul {
+  padding-top: 3rem;
+  margin: auto;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style-type: none;
+  gap: 20px;
+  font-size: 10px;
+}
+
+.playBar {
+  position: fixed;
+  bottom: 18px;
+  left: 64%;
+  transform: translateX(-50%);
+  margin: auto;
+  padding: 20px;
+  width: 60vw;
+  height: 1.8rem;
+  background-color: #3c3b3b;
+  border-radius: 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.seekBar {
+  position: absolute;
+  width: 90%;
+  margin: auto;
+  height: 5px;
+  bottom: 10px;
+  background-color: white;
+  border-radius: 2px;
+}
+.circle {
+  position: relative;
+  bottom: 4px;
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  background-color: grey;
+  left: 0%;
+}
+.playBarBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.8rem;
+}
+.card {
+  position: relative;
+  padding: 5px 5px 5px 5px;
+  height: 250px;
+  width: 220px;
+  /* border: 1px solid rgb(167, 158, 158); */
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  margin: 10px;
+}
+.imageBox {
+  position: relative;
+  width: 218px;
+  height: 185px;
+}
+.imageBox img {
+  width: 100%;
+  object-fit: contain;
+  border-radius: 9px;
+}
+.songImage {
+  display: flex;
+  flex-wrap: wrap;
+  
+}
